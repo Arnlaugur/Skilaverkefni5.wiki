@@ -1,0 +1,1 @@
+Ég valdi bootstrap Landing Page ( https://startbootstrap.com/template-overviews/landing-page/ ) því ég hef heyrt mest um bootstrap af öllum valmöguleikunum sem voru í boði en líka þar sem þar er mikið val í tilbúnum css breytum til að nota.
