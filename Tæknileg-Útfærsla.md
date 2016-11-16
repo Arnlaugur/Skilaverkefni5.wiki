@@ -7,4 +7,3 @@
 . Setti icon fyrir top menuið
 . Breyti staðsetningum á bookmark linkunum.
 . Skrifaði textann fyrir síðuna með hjálp frá: https://en.wikipedia.org/wiki/Cleopatra_(album) og https://en.wikipedia.org/wiki/The_Lumineers
--
